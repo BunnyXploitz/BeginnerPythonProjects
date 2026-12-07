@@ -3,19 +3,29 @@
 
 l = []      #Empty List
 
-for i in range(10):
+for i in range(5):
         num = int(input('Enter Number: '))
         l.append(num)
 
 num2check = int(input('Enter Number To Check: '))
 
 if num2check in l:
-        print(f' {num2check} : Present in the List! ')
+        print(f'{num2check} : Present in the List! ')
 else:
-        print(f' {num2check} : Not Present in the List! ')
+        print(f'{num2check} : Not Present in the List! ')
 
 
+#Output:
 
+Enter Number: 05
+Enter Number: 25
+Enter Number: 84
+Enter Number: 8264
+Enter Number: 143
+Enter Number To Check: 05
+05 : Present in the List!
+
+_______________________________________________________
 #Question: Write a Python Program to Create a List of 5 Students Name. Print Those Names Starting with A. 
 
 name_list = []   #Empty List to Store Names
@@ -40,3 +50,5 @@ Enter Student Name: Tanjiro
 Enter Student Name: Giyuu
 Enter Student Name: Amane
 Names Starting with A: ['Akaza', 'Amane']
+
+_____________________________________________________
