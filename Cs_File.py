@@ -6,7 +6,7 @@ for i in range(10):
 
 num2check = int(input('Enter Number To Check: '))
 
-if num_2_check in l:
+if num2check in l:
         print(f' {num2check} : Present in the List! ')
 else:
         print(f' {num2check} : Not Present in the List! ')
