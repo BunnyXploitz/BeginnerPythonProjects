@@ -228,11 +228,12 @@ Enter Employee Salary: 95000
 Enter Employee ID: 2
 Enter Employee Name: Muzan
 Enter Employee Salary: 70000
-1 Akaza Salary: 95000
-2 Muzan Salary: 70000
+Akaza Salary: 95000
+Muzan Salary: 70000
+
 Maximum Salary: 95000, Employee: Akaza
 Minimum Salary: 70000, Employee: Muzan
 
 Updated Employee Details:
-1 ['Akaza', 100000]
-2 ['Muzan', 75000]
+['Akaza', 100000]
+['Muzan', 75000]
