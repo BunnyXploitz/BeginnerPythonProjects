@@ -1,3 +1,4 @@
+____________________________________________________________
 #Question: Write a Python Program to create a List of Numbers & Enter a Number & Check if it is present in the List or Not.
 
 
@@ -25,7 +26,7 @@ Enter Number: 143
 Enter Number To Check: 05
 05 : Present in the List!
 
-_______________________________________________________
+____________________________________________________________
 #Question: Write a Python Program to Create a List of 5 Students Name. Print Those Names Starting with A. 
 
 name_list = []   #Empty List to Store Names
