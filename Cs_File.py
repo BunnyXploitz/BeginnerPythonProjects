@@ -51,4 +51,33 @@ Enter Student Name: Giyuu
 Enter Student Name: Amane
 Names Starting with A: ['Akaza', 'Amane']
 
-_____________________________________________________
+___________________________________________________________
+#Question: Write a Python Program to Create a Mixed List of Number & Names. Then Create another List from the Mixed List which contains double of the Number from the List. 
+
+
+l = []
+l2 = []
+
+for i in range(5):
+        inpt = input('Enter Name/Number: ')
+        l.append(inpt)
+
+for i in l:
+        if i.isdigit() == True:
+                a = 2 * int(i)
+                l2.append(a)
+
+print(f'Doubled List: {l2}')
+
+
+#Output:
+
+Enter Name/Number: Amane
+Enter Name/Number: Kagaya
+Enter Name/Number: 05
+Enter Name/Number: 25
+Enter Name/Number: 84
+Doubled List: [10, 50, 168]
+
+___________________________________________________________
+#Question:
