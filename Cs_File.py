@@ -80,4 +80,32 @@ Enter Name/Number: 84
 Doubled List: [10, 50, 168]
 
 ___________________________________________________________
-#Question:
+#Question: Write a Python Program to Create a List of Names & Print those Names which contains Vowels at the Last. 
+
+
+name_list = []
+n_list = []
+
+for i in range(5):
+        name = input('Enter Name: ')
+        name_list.append(name)
+
+for i in name_list:
+        if i[-1] in 'AEIOUaeiou':
+                n_list.append(i)
+
+print(f'Names Ending with Vowels: {n_list}')
+
+
+#Output:
+
+Enter Name: Akaza
+Enter Name: Muzan
+Enter Name: Amane
+Enter Name: Giyuu
+Enter Name: Shinobu
+Names Ending with Vowels: ['Akaza', 'Amane', 'Giyuu', 'Shinobu']
+
+____________________________________________________________
+#Question: Write a Python Program to Create a List of Numbers & Print those which are Divisible by 5 & 7 both. 
+
