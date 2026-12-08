@@ -241,3 +241,49 @@ Updated Employee Details:
 ____________________________________________________________
 #Question: Write a Python Program to Create a Dictionary named Phone, Username as Key and Phone Number as Value. Enter a Phone Number & check whether it is present in the Dictionary. Add a Contact in the Dictionary. Enter Username and Update His/Her Phone Number. 
 
+phone = {}
+
+for i in range(2):
+        username = input('Enter Username: ')
+        ph_num = int(input('Enter Phone Number: '))
+        phone[username] = ph_num
+
+num = int(input('Enter Phone Number to Check: '))
+if num in phone.values():
+        print(f'{num} : Exists in Phone! ')
+else:
+        print(f'{num} : Not Exists in Phone! ')
+
+new_uname = input('Enter Username to Add: ')
+new_phnum = int(input('Enter Phone Number to Add: '))
+phone[new_uname] = new_phnum
+
+print('Updated Dictionary....')
+print(phone)
+
+name = input('Enter Username: ')
+edit_phnum = int(input('Enter Updated Phone Number: '))
+phone[name] = edit_phnum
+print()
+print(phone)
+
+#Output:
+
+Enter Username: Akaza
+Enter Phone Number: 9090909090
+Enter Username: Muzan
+Enter Phone Number: 8080808080
+Enter Phone Number to Check: 8080
+8080 : Not Exists in Phone!
+Enter Username to Add: Yorichii
+Enter Phone Number to Add: 1431431435
+Updated Dictionary....
+{'Akaza': 9090909090, 'Muzan': 8080808080, 'Yorichii': 1431431435}
+Enter Username: Muzan
+Enter Updated Phone Number: 8000800080
+
+{'Akaza': 9090909090, 'Muzan': 8000800080, 'Yorichii': 1431431435}
+
+____________________________________________________________
+#Question:
+
