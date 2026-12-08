@@ -13,6 +13,8 @@ Enter any number:4
 Factorial of 4: 24
 
 
+____________________________________________________________
+
 import math
 
 r = int(input("Enter Radius of Sphere: ")) 
@@ -29,3 +31,23 @@ OUTPUT:
 Enter radius of a sphere:5
 The area of sphere is:78.53981633974483 
 The volume of sphereis:392.6990816987241
+
+____________________________________________________________
+
+num1 = int(input("enter any number:")) 
+num2 = num1
+rev=0
+while num1!=0: 
+    rem=num1%10 
+    rev=rev*10+rem 
+    num1=num1//10
+if num2==rev:
+    print(num2,"is a palindrome number") 
+else:
+    print(num2,"isnot a palindrome number")
+OUTPUT:
+enter any number: 
+1232112321isa palindrome 
+number
+enter any number:123
+123is not a palindrome number
