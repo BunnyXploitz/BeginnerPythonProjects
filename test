@@ -1,15 +1,10 @@
-import math
+n = int(input("Enter Number: ")) 
 
-r = int(input("Enter Radius of the Sphere: ")) 
+fac=1
 
-area = math.pi*r*r
-volume = math.pi*r**3
-
-print("Area of Sphere: ",area) 
-print("Volume of Sphere: ",volume)
-
+for i in range(1,n+1): 
+    fac=fac*i
+print("Factorial of",n,"is:",fac)
 OUTPUT:
-
-Enter radius of a sphere:5
-The area of sphere is:78.53981633974483 
-The volume of sphereis:392.6990816987241
+ Enter any number:4
+Factorial of 4 is:24
