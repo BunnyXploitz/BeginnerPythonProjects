@@ -260,20 +260,22 @@ ____________________________________________________________
 n=int(input("How many students?")) 
 stu={}
 for i in range(1,n+1):
-print("Enter details of student",i) 
-rollno=int(input("Enter roll
-number:")) 
-name=input("Enter name:") 
-marks=float(input("Enter marks:"))
-D={"Roll_No":rollno,"Name":name,"Marks":marks} 
-key="Stu"+str(i)
-stu[key]=D
-print("Student with marks>75are:") for 
-i in range(1,n+1):
-key="Stu"+str(i)
-if stu[key]["Marks"]>=75: 
-print(stu[key])
+    print("Enter details of student",i) 
+    rollno=int(input("Enter rollnumber:")) 
+    name=input("Enter name:") 
+    marks=float(input("Enter marks:"))
+    D={"Roll_No":rollno,"Name":name,"Marks":marks} 
+    key="Stu"+str(i)
+    stu[key]=D
+print("Student with marks>75are:")
+for i in range(1,n+1):
+    key="Stu"+str(i)
+    if stu[key]["Marks"]>=75: 
+        print(stu[key])
+
+
 OUTPUT:
+
 How many students? 3 
 Enter details of student:1 
 Enter roll number: 11 
