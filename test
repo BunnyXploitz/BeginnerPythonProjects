@@ -297,18 +297,19 @@ ____________________________________________________________
 D={0:"Zero",1:"One",2:"Two",3:"Three",4:"Four",5:"Five"} 
 ans='y'
 while ans=='y' or ans=='Y': 
-val=input("Enter value:") 
-print("value",val,end="") 
-for k in D:
-if D[k]==val: 
-print("Exists at",k) 
-break
-else:
-print("Not found")
+    val=input("Enter value:") 
+    print("value",val,end="") 
+    for k in D:
+        if D[k]==val: 
+            print("Exists at",k) 
+            break
+    else:
+        print("Not found")
 ans=input("Do you want to check more values") 
+
+
 OUTPUT :
-Enter value:
-OnevalueOneExistsat
+Enter value:OnevalueOneExistsat
 1
 Do you want to check more values: y 
 Enter value: nine
@@ -317,4 +318,4 @@ Not found
 Do you want to check more values: y 
 Enter value : Five
 Value FiveExists at 5
-Do you want to check more values n
+Do you want to check more values: n
