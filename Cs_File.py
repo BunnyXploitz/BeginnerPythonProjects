@@ -110,3 +110,26 @@ Names Ending with Vowels: ['Akaza', 'Amane', 'Giyuu', 'Shinobu']
 ____________________________________________________________
 #Question: Write a Python Program to Create a List of Numbers & Print those which are Divisible by 5 & 7 both. 
 
+l = []
+l2 = []
+
+for i in range(5):
+        num = int(input('Enter Number: '))
+        l.append(i)
+
+for j in l:
+        if j%5 == 0 and j%7 == 0:
+                l2.append(j)
+
+print(f'Numbers Divisible by 5 & 7: {l2}')
+
+
+#Output:
+
+Enter Number: 100
+Enter Number: 25
+Enter Number: 35
+Enter Number: 70
+Enter Number: 05
+Numbers Divisible by 5 & 7: [35,70]
+
