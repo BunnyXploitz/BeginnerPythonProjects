@@ -11,3 +11,21 @@ print("Factorial of",n,": ",fac)
 OUTPUT:
 Enter any number:4
 Factorial of 4: 24
+
+
+import math
+
+r = int(input("Enter Radius of Sphere: ")) 
+
+area = math.pi*r*r
+volume = math.pi*r**3
+
+print()
+print("The area of sphere is:",area) 
+print("the volume of sphere is:",volume)
+
+OUTPUT:
+
+Enter radius of a sphere:5
+The area of sphere is:78.53981633974483 
+The volume of sphereis:392.6990816987241
