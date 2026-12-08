@@ -180,3 +180,59 @@ Minimum:  79
 
 _____________________
 #Question: Write a 
+
+emp_data = {}
+
+for i in range(2):
+        emp_id = int(input('Enter Employee ID: '))
+        emp_name = input('Enter Employee Name: ')
+        emp_sal = int(input('Enter Employee Salary: '))
+        emp_data[emp_id] = [emp_name, emp_sal]
+
+max_sal = 0
+min_sal = 999999
+
+for i in emp_data:
+    name = emp_data[i][0]
+    sal = emp_data[i][1]
+
+    print(i, name, "Salary:", sal)
+
+    if sal > max_sal:
+        max_sal = sal
+        max_name = name
+
+    if sal < min_sal:
+        min_sal = sal
+        min_name = name
+
+print()
+print(f'Maximum Salary: {max_sal}, Employee: {max_name}')
+print(f'Minimum Salary: {min_sal}, Employee: {min_name}')
+
+for i in emp_data:
+    emp_data[i][1] = emp_data[i][1] + 5000
+
+print()
+print("Updated Employee Details:")
+
+for i in emp_data:
+    print(i, emp_data[i])
+
+
+#Output:
+
+Enter Employee ID: 1
+Enter Employee Name: Akaza
+Enter Employee Salary: 95000
+Enter Employee ID: 2
+Enter Employee Name: Muzan
+Enter Employee Salary: 70000
+1 Akaza Salary: 95000
+2 Muzan Salary: 70000
+Maximum Salary: 95000, Employee: Akaza
+Minimum Salary: 70000, Employee: Muzan
+
+Updated Employee Details:
+1 ['Akaza', 100000]
+2 ['Muzan', 75000]
