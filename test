@@ -1,181 +1,17 @@
-n = int(input("Enter Number: ")) 
-
-fac = 1
-
-for i in range(1,n+1): 
-        fac *= i
-
-print("Factorial of",n,": ",fac)
-
-
-OUTPUT:
-Enter any number:4
-Factorial of 4: 24
-
 
 ____________________________________________________________
-
-import math
-
-r = int(input("Enter Radius of Sphere: ")) 
-
-area = math.pi*r*r
-volume = math.pi*r**3
-
-print()
-print("The area of sphere is:",area) 
-print("the volume of sphere is:",volume)
-
-OUTPUT:
-
-Enter radius of a sphere:5
-The area of sphere is:78.53981633974483 
-The volume of sphereis:392.6990816987241
-
-____________________________________________________________
-
-num1 = int(input("Enter Number:")) 
-num2 = num1
-rev=0
-
-while num1!=0: 
-    rem=num1%10 
-    rev=rev*10+rem 
-    num1=num1//10
-
-if num2==rev:
-    print(num2,"is a Palindrome Number! ") 
-else:
-    print(num2,"is Not a Palindrome Number! ")
-
-OUTPUT:
-
-Enter Number: 12321
-12321 is a Palindrome Number! 
-
-
-____________________________________________________________
-
-
-n = int(input("Enter Number: ")) 
-
-for i in range(2,(n//2)+1):
-    if n%i==0:
-        print(n,"is not Prime Number! ") 
-        break
-    else:
-        print(n,"is a Prime Number! ")
-
-
-OUTPUT:
-
-Enter Number: 12
-12 is not prime number
-
-____________________________________________________________
-
-for i in range(1,6):
-    for j in range(1,i+1): 
-        print(j,end="")
-    print()
-
-
-OUTPUT: 
-
-1
-1 2
-1 2 3
-1 2 3 4
-1 2 3 4 5
-
-____________________________________________________________
- 
-k = 1
-for i in range(0,6):
-    for j in range(1,i+1): 
-        print(k,end="") 
-        k=k+1
-    print()
-
-
-OUTPUT:
-
-1
-2 3
-4 5 6
-7 8 9 10
-11 12 13 14 15
-
-____________________________________________________________
-
-st = input("Enter String: ") 
-
-u=l=a=d=s=0
-
-for i in st:
-    if i.isalpha(): 
-        a+=1
-        if i.isupper(): 
-            u=u+1
-        else:
-            l=l+1
-    elif i.isdigit():
-        d+=1
-    else:
-        s+=1
-
-print("No. of Alphabets: ",a) 
-print("No. of Uppercase Letters: ",u) 
-print("No. of Lowercase Letters: ",l) 
-print("No. of Digits: ",d)
-print("No. of Symbols: ",s)
-
-OUTPUT:
-Enter String: This is a Sample String123 
-No. of Alphabets: 19
-No. of Uppercase Letters: 3 
-No. of Lowercase Letters: 16
-No. of Digits: 3
-No. of Symbols: 5
-
-
-____________________________________________________________
-
-s = input("Enter String: ") 
-c=input("Enter Character: " )
-flag=0
-for i in range(0,len(s)): 
-    if s[i]==c:
-        print("in",s,"character",c,"occurred at Location: ",i+1) 
-        flag=1
-if flag==0:
-    print(c,"does not occur in ",s)
-
-
-OUTPUT:
-Enter String:p is gurukul 
-Enter any character: u
-In p is gurukul character c: occurred at location5 
-In p is gurukul character c: occurred atlocation7 
-In p is gurukul character c: occured at location9
-
-Enter any string: p is gurukul 
-Enter any character: z
-Z does not occur in p is gurukul
-
-
-____________________________________________________________
-
 L=eval(input("Enter list:")) 
 ele=eval(input("Enter element to be deleted:")) 
 for i in range(0,len(L)-1):
-if ele==L[i]: 
-L.remove(L[i])
+    if ele==L[i]: 
+        L.remove(L[i])
 print("List after removing:",ele,"is",L)
+
 OUTPUT:
+
 Enter list:[1,2,3,4,5,3]
-Enter element tobedeleted:3
-List after removing 3is: [1, 2,4, 5]
+Enter element to be deleted: 3
+List after removing 3 is: [1, 2, 4, 5]
 
 
 ____________________________________________________________
@@ -184,15 +20,17 @@ L=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20]
 L1=L[5:15:2]
 L2=L[::4]
 S=0
-foriinL1: 
-S=S+i
-Avg=0
-for i in L2: 
-Avg=Avg+i
+for i inL1: 
+    S=S+i
+    Avg=0
+    for i in L2: 
+        Avg=Avg+i
 Avg=Avg/len(L2)
+
 print("The sum of elements of first 
-slice",L1,"is",S)print("The Average of elements of second
-slice",L2,"is",Avg)
+slice",L1,"is",S)
+print("The Average of elements of second slice",L2,"is",Avg)
+
 OUTPUT:
 The sum of elements of first slice:[6, 8, 10,12, 14] is 50
 The Average of elements of second slice:[1,5,9,13,17]is 9.0
@@ -204,10 +42,13 @@ L2=eval(input("enterList2"))
 mx1=max(L1) 
 mx2=max(L2)
 if mx1>=mx2:
-print(mx1,"The maximum value is in list1atindex",L1.index(mx1)) 
+    print(mx1,"The maximum value is in list1atindex",L1.index(mx1)) 
 else:
-print(mx2,"The maximum value is in list2 at index",L2.index(mx2))
+    print(mx2,"The maximum value is in list2 at index",L2.index(mx2))
+
+
 OUTPUT:
+
 enterList1 [1,2,44,5,6]
 enterList2 [45,6,7,8]
 45The maximum value is in list2 at index 0
@@ -218,19 +59,21 @@ ____________________________________________________________
 n=int(input("Enter how many names:"))
 L=[]
 for i in range(0,n): 
-ele=input("Enter
-name:") 
-L.append(ele)
- T=tuple(L)
+    ele=input("Entername:") 
+    L.append(ele)
+T=tuple(L)
 name=input("enter name to be searched:")
 for i in range(0,n): 
-if T[i]==name:
-print(name,"is present in the tuple",T) 
-break
-else:
-print(name,"is not present in the tuple",T)
+    if T[i]==name:
+        print(name,"is present in the tuple",T) 
+        break
+    else:
+        print(name,"is not present in the tuple",T)
+
+
 OUTPUT:
-Enterhowmanynames:5 
+
+Enter how many names:5 
 Enter name: abc
 Enter name: def 
 Enter name: ghi 
