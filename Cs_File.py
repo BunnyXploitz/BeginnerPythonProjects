@@ -115,7 +115,7 @@ l2 = []
 
 for i in range(5):
         num = int(input('Enter Number: '))
-        l.append(i)
+        l.append(num)
 
 for j in l:
         if j%5 == 0 and j%7 == 0:
@@ -126,7 +126,7 @@ print(f'Numbers Divisible by 5 & 7: {l2}')
 
 #Output:
 
-Enter Number: 100
+Enter Number: 84
 Enter Number: 25
 Enter Number: 35
 Enter Number: 70
