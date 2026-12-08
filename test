@@ -89,4 +89,232 @@ OUTPUT:
 1 2 3 4 5
 
 ____________________________________________________________
+ 
+k = 1
+for i in range(0,6):
+    for j in range(1,i+1): 
+        print(k,end="") 
+        k=k+1
+    print()
 
+
+OUTPUT:
+
+1
+2 3
+4 5 6
+7 8 9 10
+11 12 13 14 15
+
+____________________________________________________________
+
+st = input("Enter String: ") 
+
+u=l=a=d=s=0
+
+for i in st:
+    if i.isalpha(): 
+        a+=1
+        if i.isupper(): 
+            u=u+1
+        else:
+            l=l+1
+    elif i.isdigit():
+        d+=1
+    else:
+        s+=1
+
+print("No. of Alphabets: ",a) 
+print("No. of Uppercase Letters: ",u) 
+print("No. of Lowercase Letters: ",l) 
+print("No. of Digits: ",d)
+print("No. of Symbols: ",s)
+
+OUTPUT:
+Enter String: This is a Sample String123 
+No. of Alphabets: 19
+No. of Uppercase Letters: 3 
+No. of Lowercase Letters: 16
+No. of Digits: 3
+No. of Symbols: 5
+
+
+____________________________________________________________
+
+s = input("Enter String: ") 
+c=input("Enter Character: " )
+flag=0
+for i in range(0,len(s)): 
+    if s[i]==c:
+        print("in",s,"character",c,"occurred at Location: ",i+1) 
+        flag=1
+if flag==0:
+    print(c,"does not occur in ",s)
+
+
+OUTPUT:
+Enter String:p is gurukul 
+Enter any character: u
+In p is gurukul character c: occurred at location5 
+In p is gurukul character c: occurred atlocation7 
+In p is gurukul character c: occured at location9
+
+Enter any string: p is gurukul 
+Enter any character: z
+Z does not occur in p is gurukul
+
+
+____________________________________________________________
+
+L=eval(input("Enter list:")) 
+ele=eval(input("Enter element to be deleted:")) 
+for i in range(0,len(L)-1):
+if ele==L[i]: 
+L.remove(L[i])
+print("List after removing:",ele,"is",L)
+OUTPUT:
+Enter list:[1,2,3,4,5,3]
+Enter element tobedeleted:3
+List after removing 3is: [1, 2,4, 5]
+
+
+____________________________________________________________
+
+L=[1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20] 
+L1=L[5:15:2]
+L2=L[::4]
+S=0
+foriinL1: 
+S=S+i
+Avg=0
+for i in L2: 
+Avg=Avg+i
+Avg=Avg/len(L2)
+print("The sum of elements of first 
+slice",L1,"is",S)print("The Average of elements of second
+slice",L2,"is",Avg)
+OUTPUT:
+The sum of elements of first slice:[6, 8, 10,12, 14] is 50
+The Average of elements of second slice:[1,5,9,13,17]is 9.0
+
+____________________________________________________________
+
+L1=eval(input("enterList1")) 
+L2=eval(input("enterList2"))
+mx1=max(L1) 
+mx2=max(L2)
+if mx1>=mx2:
+print(mx1,"The maximum value is in list1atindex",L1.index(mx1)) 
+else:
+print(mx2,"The maximum value is in list2 at index",L2.index(mx2))
+OUTPUT:
+enterList1 [1,2,44,5,6]
+enterList2 [45,6,7,8]
+45The maximum value is in list2 at index 0
+
+
+____________________________________________________________
+
+n=int(input("Enter how many names:"))
+L=[]
+for i in range(0,n): 
+ele=input("Enter
+name:") 
+L.append(ele)
+ T=tuple(L)
+name=input("enter name to be searched:")
+for i in range(0,n): 
+if T[i]==name:
+print(name,"is present in the tuple",T) 
+break
+else:
+print(name,"is not present in the tuple",T)
+OUTPUT:
+Enterhowmanynames:5 
+Enter name: abc
+Enter name: def 
+Enter name: ghi 
+Enter name: jkl 
+Enter a name:lmn
+Enter name to be searched :Def
+Def is present in the tuple('abc','def','ghi','jkl','lmn')
+
+____________________________________________________________
+
+
+T=eval(input("enter atuple:"))
+for el in T:
+ifT.count(el) >1:
+print("Tuple contains duplicate elements") 
+break
+else:
+print("Tuple do not contain any duplicate elements")
+OUTPUT:
+enter a tuple:(10,20,30,40,10,) 
+Tuple contains duplicate elements
+enter a tuple:(10,20,30)
+Tuple do not contain any duplicate elements
+
+____________________________________________________________
+
+n=int(input("How many students?")) 
+stu={}
+for i in range(1,n+1):
+print("Enter details of student",i) 
+rollno=int(input("Enter roll
+number:")) 
+name=input("Enter name:") 
+marks=float(input("Enter marks:"))
+D={"Roll_No":rollno,"Name":name,"Marks":marks} 
+key="Stu"+str(i)
+stu[key]=D
+print("Student with marks>75are:") for 
+i in range(1,n+1):
+key="Stu"+str(i)
+if stu[key]["Marks"]>=75: 
+print(stu[key])
+OUTPUT:
+How many students? 3 
+Enter details of student:1 
+Enter roll number: 11 
+Enter name: aa
+Enter marks:88
+Enter details of student:2 
+Enter roll number: 12 
+Enter name: bb
+Enter marks:66
+Enter details of student:3 
+Enter roll number: 13 
+Enter name: cc
+Enter marks: 99
+Student with marks>75 are:
+{'Roll_No':11,'Name':'aa','Marks':88.0}
+{'Roll_No':13,'Name':'cc','Marks':99.0}
+
+
+____________________________________________________________
+
+D={0:"Zero",1:"One",2:"Two",3:"Three",4:"Four",5:"Five"} 
+ans='y'
+while ans=='y' or ans=='Y': 
+val=input("Enter value:") 
+print("value",val,end="") 
+for k in D:
+if D[k]==val: 
+print("Exists at",k) 
+break
+else:
+print("Not found")
+ans=input("Do you want to check more values") 
+OUTPUT :
+Enter value:
+OnevalueOneExistsat
+1
+Do you want to check more values: y 
+Enter value: nine
+Value : nine
+Not found
+Do you want to check more values: y 
+Enter value : Five
+Value FiveExists at 5
+Do you want to check more values n
