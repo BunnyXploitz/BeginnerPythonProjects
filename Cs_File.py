@@ -133,3 +133,50 @@ Enter Number: 70
 Enter Number: 05
 Numbers Divisible by 5 & 7: [35,70]
 
+________________________
+#Question: Write a 
+
+std_dict = {}
+
+for i in range(2):
+    std_name = input('Enter Student Name: ')
+    physics = int(input('Enter Marks in Physics: '))
+    chemistry = int(input('Enter Marks in Chemistry: '))
+    maths = int(input('Enter Marks in Maths: '))
+    cs = int(input('Enter Marks in CS: '))
+    eng = int(input('Enter Marks in English: '))
+    std_dict[std_name] = [physics, chemistry, maths, cs, eng]
+
+# Calculate average
+for i in std_dict:
+    marks = std_dict[i]
+    avg = sum(marks) / 5
+    print(i, "Average: ", avg)
+
+    # Find maximum and minimum
+    print("Maximum: ", max(marks))
+    print("Minimum: ", min(marks))
+
+#Output:
+
+Enter Student Name: Akaza
+Enter Marks in Physics: 90
+Enter Marks in Chemistry: 80
+Enter Marks in Maths: 80
+Enter Marks in CS: 90
+Enter Marks in English: 95
+Enter Student Name: Muzan
+Enter Marks in Physics: 90
+Enter Marks in Chemistry: 89
+Enter Marks in Maths: 79
+Enter Marks in CS: 84
+Enter Marks in English: 83
+Akaza Average:  87.0
+Maximum:  95
+Minimum:  80
+Muzan Average:  85.0
+Maximum:  90
+Minimum:  79
+
+_____________________
+#Question: Write a 
