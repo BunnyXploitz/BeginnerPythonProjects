@@ -56,3 +56,22 @@ Enter Number: 12321
 
 ____________________________________________________________
 
+
+n = int(input("Enter Number: ")) 
+
+for i in range(2,(n//2)+1):
+    if n%i==0:
+        print(n,"is not Prime Number! ") 
+        break
+    else:
+        print(n,"is a Prime Number! ")
+
+
+OUTPUT:
+
+Enter Number: 12
+12 is not prime number
+
+
+____________________________________________________________
+
