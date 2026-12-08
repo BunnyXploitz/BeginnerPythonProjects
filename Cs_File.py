@@ -133,8 +133,8 @@ Enter Number: 70
 Enter Number: 05
 Numbers Divisible by 5 & 7: [35,70]
 
-________________________
-#Question: Write a 
+____________________________________________________________
+#Question: Write a Python Program to Create a Dictionary of Students, Students Name as Key and Marks in 5 Subjects as Values. Find Average Marks of Each Student with Name. Print Maximum and Minimum Marks of Each Student with Name.
 
 std_dict = {}
 
@@ -178,8 +178,8 @@ Muzan Average:  85.0
 Maximum:  90
 Minimum:  79
 
-_____________________
-#Question: Write a 
+____________________________________________________________
+#Question: Write a Python Program to Create a Dictionary of Employee Details, Employee ID as Key and Employee Name & Salary as Values. Print the Maximum and Minimum Salary with Employee Name. Update Salary of Each Employee by 5k.
 
 emp_data = {}
 
@@ -237,3 +237,7 @@ Minimum Salary: 70000, Employee: Muzan
 Updated Employee Details:
 ['Akaza', 100000]
 ['Muzan', 75000]
+
+____________________________________________________________
+#Question: Write a Python Program to Create a Dictionary named Phone, Username as Key and Phone Number as Value. Enter a Phone Number & check whether it is present in the Dictionary. Add a Contact in the Dictionary. Enter Username and Update His/Her Phone Number. 
+
