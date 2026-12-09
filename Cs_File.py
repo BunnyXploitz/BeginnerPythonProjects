@@ -316,3 +316,27 @@ Enter Price: 999
 Products Having Price < 1k....
 ['ESP32', 999]
 
+
+____________________________________________________________
+
+n_list = {}
+for i in range(5):
+        name = input('Enter Name: ')
+        n_list.append(name)
+
+print()
+print('Names Having More Than 5 Characters....')
+for i in n_list:
+        if len(i) > 5:
+                print(i)
+
+#Output:
+Enter Name: Giyuu Tomioka
+Enter Name: Shinobu Kocho
+Enter Name: Sumi
+Enter Name: Naho
+Enter Name: Kiyo
+
+Names Having More Than 5 Characters....
+Giyuu Tomioka
+Shinobu Kocho
