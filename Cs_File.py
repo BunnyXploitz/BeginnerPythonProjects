@@ -287,3 +287,32 @@ Enter Updated Phone Number: 8000800080
 ____________________________________________________________
 #Question:
 
+
+p_d = {}
+
+for i in range(3):
+        p_id = int(input('Enter Product ID: '))
+        p_name = input('Enter Product Name: ')
+        p_price = int(input('Enter Price: '))
+        p_d[p_id] = [p_name, p_price]
+
+print()
+print('Products Having Price < 1k....')
+for i in p_d.values():
+        if i[1] < 1000:
+                print(i)
+
+#Output:
+Enter Product ID: 1
+Enter Product Name: Arduino Kit
+Enter Price: 25000
+Enter Product ID: 2
+Enter Product Name: Flipper Zero
+Enter Price: 59000
+Enter Product ID: 3
+Enter Product Name: ESP32
+Enter Price: 999
+
+Products Having Price < 1k....
+['ESP32', 999]
+
