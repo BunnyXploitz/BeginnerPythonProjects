@@ -140,12 +140,12 @@ std_dict = {}
 
 for i in range(2):
     std_name = input('Enter Student Name: ')
-    physics = int(input('Enter Marks in Physics: '))
-    chemistry = int(input('Enter Marks in Chemistry: '))
-    maths = int(input('Enter Marks in Maths: '))
+    phy = int(input('Enter Marks in Physics: '))
+    chem = int(input('Enter Marks in Chemistry: '))
+    math = int(input('Enter Marks in Maths: '))
     cs = int(input('Enter Marks in CS: '))
     eng = int(input('Enter Marks in English: '))
-    std_dict[std_name] = [physics, chemistry, maths, cs, eng]
+    std_dict[std_name] = [phy, chem, math, cs, eng]
 
 # Calculate average
 for i in std_dict:
